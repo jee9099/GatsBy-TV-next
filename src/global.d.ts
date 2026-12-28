@@ -29,7 +29,8 @@ interface HotModule {
 		status: () => string;
 	};
 }
-
+https://drive.google.com/file/d/1cuVlPpuzNeqHzsTG0a3OOgLh32-nwV5n/view?usp=sharing
+https://drive.google.com/file/d/1MUUvjy-TyFXApCZp23nNfCmtH_PVlNy2/view?usp=sharing
 declare const module: HotModule;
 
 declare module '*?raw' {
